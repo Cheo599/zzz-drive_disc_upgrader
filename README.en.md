@@ -1,3 +1,5 @@
+[中文](README.md)
+
 # Zenless Zone Zero Drive Disc Upgrader
 
 This project automates the enhancement workflow for the selected Drive Disc position in the character screen of Zenless Zone Zero. It upgrades eligible level 0 Drive Discs to level 3 one by one.
